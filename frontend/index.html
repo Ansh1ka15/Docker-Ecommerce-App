@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Frontend</title>
+</head>
+<body>
+    <h1>React Frontend</h1>
+    <button onclick="checkAPI()">Check API</button>
+
+    <p id="result"></p>
+
+    <script>
+        async function checkAPI() {
+            const response = await fetch("http://localhost:3001/");
+            const data = await response.text();
+
+            document.getElementById("result").innerText = data;
+        }
+    </script>
+</body>
+</html>
